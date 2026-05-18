@@ -1,0 +1,28 @@
+seed: 7
+
+geometry:
+  curvature: -1.0
+  models:
+    - lorentz
+    - poincare
+
+synthetic_tree:
+  branching_factor: 3
+  height: 4
+
+training:
+  latent_dims: [2, 4, 8, 16]
+  demo_dim: 2
+  steps: 600
+  learning_rate: 0.03
+  lambda_hsig: 0.2
+  sigma: 1.0
+  tau: 1.0
+  num_directions: 32
+  holdout_directions: 64
+  pair_batch_size: 512
+
+outputs:
+  figures_dir: outputs/figures
+  tables_dir: outputs/tables
+  checkpoints_dir: outputs/checkpoints

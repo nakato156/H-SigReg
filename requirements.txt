@@ -1,0 +1,10 @@
+torch>=2.2
+geoopt>=0.5.0
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+networkx>=3.2
+jupyter>=1.0
+ipykernel>=6.29
+pyyaml>=6.0
